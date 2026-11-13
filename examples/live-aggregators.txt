@@ -1,0 +1,128 @@
+# nymprio live run, Nym mainnet, 2026-11-13 (CET; times in the logs). nym-client 1.1.86.
+# The aggregators' side: set-up, the leader's and the helper's serve logs, the directory lock.
+# Unedited, apart from these headers and the "---" lines that mark a stop or a kill. The leader and helper directories (Nym identities, keys, state) were
+# deleted after the run; the addresses below no longer exist.
+
+######## nymprio init --dir leader --role leader   (timed with bash time)
+
+10:49:51  creating the leader's Nym identity (it stays in leader/nym)
+leader ready in leader
+  Nym address: 9mEfsUKT7ejwYs34saGtnadjA2A7SA1iHoCtcSyExWj.Cvd3ZU1yobSNDjmGCpRwdhnJNRPRufY2diopUzVhd3oc@7B5tMBbndS1cgb9NQh8wijEfqUk7512adoGJCLFMx4pf
+next: get the helper's helper.pub.json and the collector's public key, then run `nymprio task --dir leader ...`
+
+real	0m2.360s
+user	0m0.074s
+sys	0m0.023s
+
+######## nymprio init --dir helper --role helper
+
+10:49:54  creating the helper's Nym identity (it stays in helper/nym)
+helper ready in helper
+  Nym address: FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR
+next: send helper/helper.pub.json to the leader (it is public), then run `nymprio join` with the bundle you get back
+
+real	0m2.481s
+user	0m0.094s
+sys	0m0.016s
+
+######## nymprio task --dir leader ... --bucket linux --bucket macos --bucket windows --window 15m --min-batch 5 --end 3h
+
+task created in leader
+  title:       Which OS do you run nym-client on?
+  measures:    histogram over linux, macos, windows
+  windows:     15m0s each, 2026-11-13T09:50:02Z to 2026-11-13T12:50:02Z
+  min batch:   5 valid reports per released total
+  leader:      9mEfsUKT7ejwYs34saGtnadjA2A7SA1iHoCtcSyExWj.Cvd3ZU1yobSNDjmGCpRwdhnJNRPRufY2diopUzVhd3oc@7B5tMBbndS1cgb9NQh8wijEfqUk7512adoGJCLFMx4pf
+  helper:      FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR
+  fingerprint: f510-f170-af20-af00-6e76
+
+next:
+  1. hand leader/helper-bundle.json to the helper privately (it holds the secret both aggregators share), then delete it here
+  2. publish leader/task.json (public) and its fingerprint for clients and the collector
+  3. run: nymprio serve --dir leader
+
+######## nymprio join --dir helper helper-bundle.json   (the bundle was deleted right after)
+
+joined task 04326738d46ff1e5
+  title:       Which OS do you run nym-client on?
+  measures:    histogram over linux, macos, windows
+  windows:     15m0s each, 2026-11-13T09:50:02Z to 2026-11-13T12:50:02Z
+  min batch:   5 valid reports per released total
+  leader:      9mEfsUKT7ejwYs34saGtnadjA2A7SA1iHoCtcSyExWj.Cvd3ZU1yobSNDjmGCpRwdhnJNRPRufY2diopUzVhd3oc@7B5tMBbndS1cgb9NQh8wijEfqUk7512adoGJCLFMx4pf
+  helper:      FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR
+  fingerprint: f510-f170-af20-af00-6e76
+
+check the fingerprint with the leader, delete the bundle, then run: nymprio serve --dir helper
+
+######## leader: nymprio serve --dir leader
+
+10:50:06  leader for task 04326738 (f510-f170-af20-af00-6e76): 0 reports valid, 0 pending, 0 rejected so far
+10:50:08  Nym client ready in 2.0s
+10:50:08  listening on 9mEfsUKT7ejwYs34saGtnadjA2A7SA1iHoCtcSyExWj.Cvd3ZU1yobSNDjmGCpRwdhnJNRPRufY2diopUzVhd3oc@7B5tMBbndS1cgb9NQh8wijEfqUk7512adoGJCLFMx4pf
+10:50:33  report stored for window 2026-11-13T09:50Z (1 pending)
+10:50:37  report stored for window 2026-11-13T09:50Z (2 pending)
+10:50:42  report stored for window 2026-11-13T09:50Z (3 pending)
+10:50:43  job 004d254c: helper checked 2 reports, 2 valid, 0 rejected
+10:50:44  job 9055527b: helper checked 1 reports, 1 valid, 0 rejected
+10:50:47  report stored for window 2026-11-13T09:50Z (1 pending)
+10:50:52  report stored for window 2026-11-13T09:50Z (2 pending)
+10:50:56  report stored for window 2026-11-13T09:50Z (3 pending)
+10:51:00  report stored for window 2026-11-13T09:50Z (4 pending)
+10:51:07  report stored for window 2026-11-13T09:50Z (5 pending)
+10:51:10  job 4535784b: helper checked 5 reports, 5 valid, 0 rejected
+10:51:11  report stored for window 2026-11-13T09:50Z (1 pending)
+10:51:18  report stored for window 2026-11-13T09:50Z (2 pending)
+10:51:24  report stored for window 2026-11-13T09:50Z (3 pending)
+10:51:31  report stored for window 2026-11-13T09:50Z (4 pending)
+10:51:41  job f2031671: helper checked 4 reports, 4 valid, 0 rejected
+--- leader stopped (SIGTERM) 10:53:32, restarting on the new binary
+10:53:33  leader for task 04326738 (f510-f170-af20-af00-6e76): 12 reports valid, 0 pending, 0 rejected so far
+10:53:36  Nym client ready in 2.4s
+10:53:36  listening on 9mEfsUKT7ejwYs34saGtnadjA2A7SA1iHoCtcSyExWj.Cvd3ZU1yobSNDjmGCpRwdhnJNRPRufY2diopUzVhd3oc@7B5tMBbndS1cgb9NQh8wijEfqUk7512adoGJCLFMx4pf
+11:05:14  report stored for window 2026-11-13T10:05Z (1 pending)
+11:05:20  report stored for window 2026-11-13T10:05Z (2 pending)
+11:05:40  job e178621f: helper checked 2 reports, 2 valid, 0 rejected
+11:07:19  window 2026-11-13T09:50Z released to the collector: 12 reports
+11:07:24  repeated collect request answered again
+11:09:12  report stored for window 2026-11-13T10:05Z (1 pending)
+11:09:39  job 587632d9: helper checked 1 report, 1 valid, 0 rejected
+11:22:05  refused collect: too_few
+--- leader and helper stopped (SIGTERM) 11:22:44, end of the run
+
+######## helper: nymprio serve --dir helper   (the nym-client error at 10:51:58 came from two serves on one directory: bug 5, now a lock)
+
+10:50:06  helper for task 04326738 (f510-f170-af20-af00-6e76): 0 valid reports over 0 windows so far
+10:50:09  Nym client ready in 2.4s
+10:50:09  listening on FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR
+10:50:40  job 004d254c: checked 2 reports, 2 valid
+10:50:43  job 9055527b: checked 1 reports, 1 valid
+10:51:09  job 4535784b: checked 5 reports, 5 valid
+10:51:39  job f2031671: checked 4 reports, 4 valid
+--- helper stopped 10:51:58, restarting
+10:51:58  helper for task 04326738 (f510-f170-af20-af00-6e76): 12 valid reports over 1 windows so far
+nym: nym-client exited during startup:
+ common/client-core/src/client/base_client/non_wasm_helpers.rs:27: Creating fresh surb database
+2026-11-13T09:51:58.146000Z ERROR common/client-core/surb-storage/src/backend/fs_backend/manager.rs:58: Failed to initialize SQLx database: while executing migrations: error returned from database: (code: 522) disk I/O error
+2026-11-13T09:51:58.146013Z  INFO nym-sqlx-pool-guard/src/lib.rs:80: Closing sqlite pool: helper/nym/.nym/clients/nymprio/data/persistent_reply_store.sqlite
+2026-11-13T09:52:00.179892Z  WARN nym-sqlx-pool-guard/src/lib.rs:93: Timed out waiting for OS file handles for sqlite database to be released; another connection to the same file may still be open. Path = helper/nym/.nym/clients/nymprio/data/persistent_reply_store.sqlite
+2026-11-13T09:52:00.179965Z ERROR common/client-core/src/client/base_client/non_wasm_helpers.rs:31: setup_fresh_backend: Failed to setup persistent storage backend for our reply needs: failed to perform sqlx migration: while executing migrations: error returned from database: (code: 522) disk I/O error
+2026-11-13T09:52:00.180006Z ERROR clients/native/src/main.rs:26: experienced a failure with our reply surb persistent storage: failed to perform sqlx migration: while executing migrations: error returned from database: (code: 522) disk I/O error
+An error occurred: experienced a failure with our reply surb persistent storage: failed to perform sqlx migration: while executing migrations: error returned from database: (code: 522) disk I/O error
+
+--- helper stopped (SIGTERM) 10:53:33, restarting on the new binary
+10:53:33  helper for task 04326738 (f510-f170-af20-af00-6e76): 12 valid reports over 1 windows so far
+10:53:36  Nym client ready in 2.2s
+10:53:36  listening on FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR
+11:05:36  job e178621f: checked 2 reports, 2 valid
+11:07:18  window 2026-11-13T09:50Z: sealed share released (12 reports)
+--- helper's nym-client (pid 2506479) killed with SIGKILL 11:07:43
+11:07:43  Nym client trouble (nym-client websocket: failed to get reader: failed to read frame header: EOF); restarting it in 10s
+11:08:09  Nym client ready in 15.2s
+11:08:09  listening on FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR
+11:09:37  job 587632d9: checked 1 report, 1 valid
+--- leader and helper stopped (SIGTERM) 11:22:44, end of the run
+
+######## a second nymprio serve --dir helper while the first runs (10:53)
+
+helper is already being served by another nymprio process
+exit 3

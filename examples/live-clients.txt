@@ -1,0 +1,193 @@
+# nymprio live run, Nym mainnet, 2026-11-13 (CET). The clients' and the collector's side, in order.
+# Every report, status and collect below ran its own throwaway nym-client. Unedited apart from headers.
+
+######## window 1 (09:50:02Z-10:05:02Z): 12 reports, one nym-client each
+
+=== report 1: --value linux  (10:50:30)
+10:50:30  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:30  starting a new Nym client (throwaway identity) for: uploading one report
+10:50:33  Nym client ready in 2.2s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:50:35  Nym client stopped, its identity deleted
+exit 0, 4.3 s
+=== report 2: --value linux  (10:50:35)
+10:50:35  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:35  starting a new Nym client (throwaway identity) for: uploading one report
+10:50:36  Nym client ready in 1.8s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:50:38  Nym client stopped, its identity deleted
+exit 0, 3.8 s
+=== report 3: --value macos  (10:50:38)
+10:50:38  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:38  starting a new Nym client (throwaway identity) for: uploading one report
+10:50:42  Nym client ready in 3.1s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:50:44  Nym client stopped, its identity deleted
+exit 0, 5.4 s
+=== report 4: --value linux  (10:50:44)
+10:50:44  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:44  starting a new Nym client (throwaway identity) for: uploading one report
+10:50:46  Nym client ready in 2.2s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:50:48  Nym client stopped, its identity deleted
+exit 0, 4.1 s
+=== report 5: --value windows  (10:50:48)
+10:50:48  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:48  starting a new Nym client (throwaway identity) for: uploading one report
+10:50:51  Nym client ready in 3.0s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:50:53  Nym client stopped, its identity deleted
+exit 0, 5.1 s
+=== report 6: --value linux  (10:50:53)
+10:50:53  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:53  starting a new Nym client (throwaway identity) for: uploading one report
+10:50:55  Nym client ready in 2.2s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:50:58  Nym client stopped, its identity deleted
+exit 0, 4.3 s
+=== report 7: --value macos  (10:50:58)
+10:50:58  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:50:58  starting a new Nym client (throwaway identity) for: uploading one report
+10:51:00  Nym client ready in 2.0s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:51:02  Nym client stopped, its identity deleted
+exit 0, 4.0 s
+=== report 8: --value linux  (10:51:02)
+10:51:02  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:51:02  starting a new Nym client (throwaway identity) for: uploading one report
+10:51:06  Nym client ready in 4.3s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:51:09  Nym client stopped, its identity deleted
+exit 0, 7.3 s
+=== report 9: --value linux  (10:51:09)
+10:51:09  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:51:09  starting a new Nym client (throwaway identity) for: uploading one report
+10:51:11  Nym client ready in 1.8s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:51:14  Nym client stopped, its identity deleted
+exit 0, 5.4 s
+=== report 10: --value windows  (10:51:14)
+10:51:14  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:51:14  starting a new Nym client (throwaway identity) for: uploading one report
+10:51:17  Nym client ready in 3.0s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:51:19  Nym client stopped, its identity deleted
+exit 0, 5.2 s
+=== report 11: --value macos  (10:51:19)
+10:51:19  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:51:19  starting a new Nym client (throwaway identity) for: uploading one report
+10:51:23  Nym client ready in 3.4s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:51:27  Nym client stopped, its identity deleted
+exit 0, 7.2 s
+=== report 12: --value linux  (10:51:27)
+10:51:27  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:51:27  starting a new Nym client (throwaway identity) for: uploading one report
+10:51:30  Nym client ready in 3.7s
+report stored by the leader for the window starting 2026-11-13T09:50:02Z
+10:51:35  Nym client stopped, its identity deleted
+exit 0, 8.4 s
+=== done 10:51:35
+
+######## nymprio status task.json   (10:51)
+
+10:51:43  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+10:51:43  starting a new Nym client (throwaway identity) for: asking the leader for counts
+10:51:47  Nym client ready in 3.8s
+task f510-f170-af20-af00-6e76: Which OS do you run nym-client on?
+  2026-11-13T09:50Z  open      12 valid  0 pending  0 rejected
+10:51:50  Nym client stopped, its identity deleted
+exit 0
+
+######## nymprio collect task.json --keys collector.json   (10:51, window 1 still open: refused before anything is sent)
+
+no window of this task can be collected yet
+exit 1
+
+######## window 2 (10:05:02Z-10:20:02Z): 2 reports
+
+=== report --value macos (11:05:11)
+11:05:11  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:05:11  starting a new Nym client (throwaway identity) for: uploading one report
+11:05:13  Nym client ready in 2.3s
+report stored by the leader for the window starting 2026-11-13T10:05:02Z
+11:05:17  Nym client stopped, its identity deleted
+exit 0
+=== report --value linux (11:05:17)
+11:05:17  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:05:17  starting a new Nym client (throwaway identity) for: uploading one report
+11:05:19  Nym client ready in 1.9s
+report stored by the leader for the window starting 2026-11-13T10:05:02Z
+11:05:23  Nym client stopped, its identity deleted
+exit 0
+
+######## nymprio collect task.json --keys collector.json   (11:07, after window 1 + 2 min grace)
+
+11:07:13  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:07:13  starting a new Nym client (throwaway identity) for: collecting one window
+11:07:15  Nym client ready in 1.8s
+Which OS do you run nym-client on?
+window 2026-11-13T09:50:02Z to 2026-11-13T10:05:02Z: 12 valid reports
+  linux            7
+  macos            3
+  windows          2
+11:07:20  Nym client stopped, its identity deleted
+exit 0, 7 s
+
+######## the same collect again, --json (a repeat gets the stored answer; the leader logs 'repeated collect request answered again')
+
+11:07:20  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:07:20  starting a new Nym client (throwaway identity) for: collecting one window
+11:07:22  Nym client ready in 1.7s
+{
+  "histogram": {
+    "linux": 7,
+    "macos": 3,
+    "windows": 2
+  },
+  "kind": "histogram",
+  "reports": 12,
+  "task": "04326738d46ff1e551f7c49bb30883fb5a6b676af43d5e5d4954e658cd574ccf",
+  "window_end": "2026-11-13T10:05:02Z",
+  "window_start": "2026-11-13T09:50:02Z"
+}
+11:07:25  Nym client stopped, its identity deleted
+exit 0
+
+######## nymprio status task.json   (11:07)
+
+11:07:25  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:07:25  starting a new Nym client (throwaway identity) for: asking the leader for counts
+11:07:27  Nym client ready in 1.9s
+task f510-f170-af20-af00-6e76: Which OS do you run nym-client on?
+  2026-11-13T09:50Z  released  12 valid  0 pending  0 rejected
+  2026-11-13T10:05Z  open      2 valid  0 pending  0 rejected
+11:07:30  Nym client stopped, its identity deleted
+exit 0
+
+######## nymprio collector-keys --out other/collector.json, then a collect of window 1 with those keys (refused before anything is sent)
+
+=== collect window 1 again, signed with another collector's key (11:07:43)
+these keys are not this task's collector keys
+exit 3
+
+######## after the helper's nym-client was killed with SIGKILL (11:07:43; helper back on the same address 11:08:09): a report with --jitter 1m
+
+=== report --value windows --jitter 1m (11:08:13), after the helper's nym-client was killed
+11:08:13  waiting 57s (jitter) before sending
+11:09:10  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:09:10  starting a new Nym client (throwaway identity) for: uploading one report
+11:09:12  Nym client ready in 1.9s
+report stored by the leader for the window starting 2026-11-13T10:05:02Z
+11:09:14  Nym client stopped, its identity deleted
+exit 0, 61 s
+
+######## nymprio collect task.json --keys collector.json --window 2026-11-13T10:10:00Z --wait   (window 2: 3 reports, minimum 5; the leader refuses without asking the helper)
+
+11:07:30  waiting until 2026-11-13T10:22:02Z
+11:22:02  task fingerprint f510-f170-af20-af00-6e76 (compare it with the one the task's owner published)
+11:22:02  starting a new Nym client (throwaway identity) for: collecting one window
+11:22:04  Nym client ready in 2.9s
+refused: only 3 valid reports in this window, the task needs 5 (too_few)
+11:22:07  Nym client stopped, its identity deleted
+exit 1

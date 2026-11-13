@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "04326738d46ff1e551f7c49bb30883fb5a6b676af43d5e5d4954e658cd574ccf",
+  "title": "Which OS do you run nym-client on?",
+  "measurement": {
+    "kind": "histogram",
+    "buckets": [
+      "linux",
+      "macos",
+      "windows"
+    ]
+  },
+  "leader": "9mEfsUKT7ejwYs34saGtnadjA2A7SA1iHoCtcSyExWj.Cvd3ZU1yobSNDjmGCpRwdhnJNRPRufY2diopUzVhd3oc@7B5tMBbndS1cgb9NQh8wijEfqUk7512adoGJCLFMx4pf",
+  "helper": "FRwuAKCwxY8zG2P7WhWV7EAsH13ZmDwGv8fEKaYrgFoa.A1c8xFco7kkFfVpkiCkxVcTUmn75Yi2VSxBUBVm9SFaC@5ZWdDN9pQ18vYkYYs5ZERh4P4JLtMiijscZ6FvwSfVxR",
+  "helper_key": "XbwJIRs+Iuv8i7zIpilBNmdNTN/AnRb09fqkRU17skY=",
+  "collector_key": "cXbeJctSaXzS1QsgS2mgcRBEPHd0GamUTglv81Iwono=",
+  "collector_sign": "pT7cIQzzv6H4MWywscAyr5OXf3+v5LJeRBin3Uk/19o=",
+  "window_seconds": 900,
+  "min_batch": 5,
+  "start": "2026-11-13T09:50:02Z",
+  "end": "2026-11-13T12:50:02Z"
+}
