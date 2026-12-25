@@ -92,7 +92,7 @@ Aggregators (two operators who don't share data):
   nymprio init --dir DIR --role leader|helper          make the aggregator's Nym identity (helper: also its key)
   nymprio task --dir LEADER --helper HELPER.pub.json --collector COLLECTOR.pub.json
                --title T (--count | --sum MAX | --bucket A --bucket B ...)
-               --window 1h --min-batch 10 [--start TIME] --end 30d     define the task (leader)
+               --window 1h --min-batch 10 [--start TIME] --end 720h    define the task (leader)
   nymprio join --dir HELPER BUNDLE.json               helper: take the task from the leader's bundle
   nymprio serve --dir DIR                              run the aggregator (leader or helper)
 Collector (the one who reads the totals):

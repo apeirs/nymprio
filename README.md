@@ -118,7 +118,7 @@ nymprio collector-keys --out collector.json      # send collector.pub.json to th
 nymprio init --dir leader --role leader
 nymprio task --dir leader --helper helper.pub.json --collector collector.pub.json \
   --title "Which OS do you run nym-client on?" --bucket linux --bucket macos --bucket windows \
-  --window 24h --min-batch 50 --end 30d
+  --window 24h --min-batch 50 --end 720h
 nymprio serve --dir leader                       # send leader/helper-bundle.json to the helper privately, then delete it
 ```
 
